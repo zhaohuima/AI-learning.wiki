@@ -21,3 +21,5 @@
 > 第五步：根据数据类型进行分类（例如回归算法中要找出是auto-regressive 类型的数据还是Exgonous类型的数据），理解每种数据如何contribute 算法模型的输出结果
 
 > 第六步：根据贡献度的大小，拆分数据的优先级（MVP）
+
+## Data Preparation
