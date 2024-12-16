@@ -23,7 +23,7 @@
 > 第六步：根据贡献度的大小，拆分数据的优先级（MVP）
 
 ## 2.Data Preparation
-### 1. Data Collection including new data annotation
+### 1. Data Collection including new data annotation（标注）
 ### 2. Pre-Processing including normalization, and cleansing
 ### 3. Splitting
 ## 3.Training Model preparation(Algirithms)
