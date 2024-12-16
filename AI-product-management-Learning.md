@@ -44,7 +44,7 @@
 
 > > > Suitable
 
-> > **Data Quantity**
+> > **Data Quantity** (Diversity)
 
 ### 2. Pre-Processing including normalization, and cleansing
 ### 3. Splitting
