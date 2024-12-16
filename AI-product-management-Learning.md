@@ -60,20 +60,20 @@
 
 ## 3.Training Model preparation(Algirithms)
 
-### 在supervised training model中，有3中典型的针对regression的算法，这三种模型使用的feature sets范围从小到大，
+> ### 在supervised training model中，有3中典型的针对regression的算法，这三种模型使用的feature sets范围从小到大，
 
-> 3.1.1 线性回归
+> > 3.1.1 线性回归
 
-> 3.1.2. 决策树
+> > 3.1.2. 决策树
 
-> 3.1.3. 神经网络（适用于极度复杂的数据）
+> > 3.1.3. 神经网络（适用于极度复杂的数据）
 
-### 在supervised training model中，有3中典型的针对classification的算法
+> ### 在supervised training model中，有3中典型的针对classification的算法
 
-> 3.2.1. Logistic Regression
+> > 3.2.1. Logistic Regression
 
-> 3.2.2. Decision Tree
+> > 3.2.2. Decision Tree
 
-> 3.2.3. Neural Networks
+> > 3.2.3. Neural Networks
 
-## 4.Training Model Evaluation
+> ## 4.Training Model Evaluation
