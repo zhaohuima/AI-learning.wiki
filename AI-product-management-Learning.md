@@ -56,7 +56,7 @@
 
 > Cleansing（目的时消除数据中的噪声、错误、重复和缺失等）
 
-### 第三步 Splitting。把数据集分成子集分别用于，training, validation, test
+### 第三步 Splitting。把数据集分成子集分别用于，training（80%）, validation（10%）, test（10%）
 
 ## 3.Training Model preparation(Algirithms)
 ## 4.Training Model Evaluation
