@@ -46,7 +46,14 @@
 
 > > **Data Quantity** (Diversity)
 
-### 2. Pre-Processing including normalization, and cleansing
+### 2. Pre-Processing including 
+
+> Combine
+
+> normalization
+
+> and cleansing
+
 ### 3. Splitting
 ## 3.Training Model preparation(Algirithms)
 ## 4.Training Model Evaluation
