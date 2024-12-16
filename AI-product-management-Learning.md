@@ -60,7 +60,7 @@
 
 ## 3.Training Model preparation(Algirithms)
 
-在supervised training model中，有3中典型的算法，这三种模型使用的feature sets范围从小到大，
+在supervised training model中，有3中典型的针对regression的算法，这三种模型使用的feature sets范围从小到大，
 
 3.1. 线性回归
 
