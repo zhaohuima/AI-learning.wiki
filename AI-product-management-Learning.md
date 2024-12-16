@@ -52,7 +52,7 @@
 
 > Combine
 
-> Normalization
+> Normalization（例如， 如果一个温度随时间的预测模型，温度的数据既有摄氏度，又有华氏度，需要先转化成同样单位的数据）
 
 > Cleansing
 
