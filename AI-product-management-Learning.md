@@ -34,7 +34,7 @@
 > > Adding metadata（为原始数据如图片、视频等添加数据的额外信息和描述）
 
 > 准备数据时需要考虑
-> > Data Quality。 包括
+> > **Data Quality。** 包括
 
 > > > Accurate
 
@@ -44,7 +44,7 @@
 
 > > > Suitable
 
-> > Data Quantity
+> > **Data Quantity**
 
 ### 2. Pre-Processing including normalization, and cleansing
 ### 3. Splitting
