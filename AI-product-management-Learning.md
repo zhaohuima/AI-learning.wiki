@@ -50,9 +50,9 @@
 
 > Combine
 
-> normalization
+> Normalization
 
-> and cleansing
+> Cleansing
 
 ### 3. Splitting
 ## 3.Training Model preparation(Algirithms)
