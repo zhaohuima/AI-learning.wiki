@@ -24,7 +24,7 @@
 
 ## 2.Data Preparation
 ### 1. Data Collection including new data annotation（标注）
-> 对于Supervised learning model, 收集数据时需要考虑
+> 1. 对于Supervised learning model, 收集数据时需要考虑
 > > **Data Quality。** 包括
 
 > > > Suitable（Relevant）
@@ -37,7 +37,7 @@
 
 > > **Data Quantity** (Diversity)
 
-> 数据标注。收集上来的原始的数据（Row data）可以不符合模型训练的格式等要求，所以需要Data annotation，Data annotation就是给机器学习模型使用的给数据打标签的过程
+> 2. 数据标注。收集上来的原始的数据（Row data）可以不符合模型训练的格式等要求，所以需要Data annotation，Data annotation就是给机器学习模型使用的给数据打标签的过程
 > 数据标注可以包括
 
 > > 1. Tagging(打标签，例如标注图片中哪些是猫)
