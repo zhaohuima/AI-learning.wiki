@@ -27,13 +27,13 @@
 > 对于Supervised learning model, 收集数据时需要考虑
 > > **Data Quality。** 包括
 
+> > > Suitable
+
 > > > Accurate
 
 > > > complete
 
 > > > Reliable
-
-> > > Suitable
 
 > > **Data Quantity** (Diversity)
 
