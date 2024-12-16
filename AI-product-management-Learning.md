@@ -26,8 +26,11 @@
 ### 1. Data Collection including new data annotation（标注）
 > 数据标注。收集上来的原始的数据（Row data）可以不符合模型训练的格式等要求，所以需要Data annotation，Data annotation就是给机器学习模型使用的给数据打标签的过程
 > 数据标注可以包括
+
 > > Tagging(打标签，例如标注图片中哪些是猫)
+
 > > Categorizing（分类）
+
 > > Adding metadata（为原始数据如图片、视频等添加数据的额外信息和描述）
 > 准备数据时需要考虑
 > > Data Quality。 包括
