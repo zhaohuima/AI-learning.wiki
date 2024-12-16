@@ -48,7 +48,7 @@
 
 
 
-### 2. Pre-Processing（预处理） including 
+### 2. Pre-Processing（预处理）可以通过手动或者自动的方式进行。 including 
 
 > Combine
 
