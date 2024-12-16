@@ -60,10 +60,12 @@
 
 ## 3.Training Model preparation(Algirithms)
 
-在supervised training model中，有3中典型的算法
+在supervised training model中，有3中典型的算法，这三种模型使用的feature sets范围从小到大，
 
 3.1. 线性回归
+
 3.2. 决策树
+
 3.3. 神经网络
 
 ## 4.Training Model Evaluation
