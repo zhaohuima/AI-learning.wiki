@@ -33,7 +33,7 @@
 
 > > Adding metadata（为原始数据如图片、视频等添加数据的额外信息和描述）
 
-> 准备数据时需要考虑
+> 对于Supervised learning model, 准备数据时需要考虑
 > > **Data Quality。** 包括
 
 > > > Accurate
