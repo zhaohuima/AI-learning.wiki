@@ -59,4 +59,11 @@
 ### 第三步 Splitting。把数据集分成子集分别用于，training（80%）, validation（10%）, test（10%）
 
 ## 3.Training Model preparation(Algirithms)
+
+在supervised training model中，有3中典型的算法
+
+3.1. 线性回归
+3.2. 决策树
+3.3. 神经网络
+
 ## 4.Training Model Evaluation
