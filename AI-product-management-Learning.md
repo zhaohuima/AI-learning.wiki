@@ -56,6 +56,7 @@
 
 > Cleansing
 
-### 第三步 Splitting
+### 第三步 Splitting。把数据集分成子集分别用于，training, validation, test
+
 ## 3.Training Model preparation(Algirithms)
 ## 4.Training Model Evaluation
