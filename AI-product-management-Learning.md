@@ -23,7 +23,7 @@
 > 第六步：根据贡献度的大小，拆分数据的优先级（MVP）
 
 ## 2.Data Preparation
-### 1. Data Collection including new data annotation（标注）
+### 第一步 Data Collection including new data annotation（标注）
 > 1. 对于Supervised learning model, 收集数据时需要考虑
 > > **Data Quality。** 包括
 
@@ -48,7 +48,7 @@
 
 
 
-### 2. Pre-Processing（预处理）可以通过手动或者自动的方式进行。 including 
+### 第二步 Pre-Processing（预处理）可以通过手动或者自动的方式进行。 including 
 
 > Combine
 
@@ -56,6 +56,6 @@
 
 > Cleansing
 
-### 3. Splitting
+### 第三步 Splitting
 ## 3.Training Model preparation(Algirithms)
 ## 4.Training Model Evaluation
