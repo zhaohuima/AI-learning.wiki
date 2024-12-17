@@ -37,7 +37,7 @@
 
 > > **Data Quantity** (Diversity)
 
-> 2. 数据标注。收集上来的原始的数据（Row data）可以不符合模型训练的格式等要求，所以需要Data annotation，Data annotation就是给机器学习模型使用的给数据打标签的过程。注释后的数据被称为“真实数据”（ground truth data）
+> 2. 数据标注。收集上来的原始的数据（Row data）可以不符合模型训练的格式等要求，所以需要Data annotation，Data annotation就是给机器学习模型使用的给数据打标签的过程。注释后的数据被称为“真实数据”（ground truth data）。要创建注释指南：清晰的注释指南确保一致性，良好的说明应包括示例，以减少混淆。
 > 数据标注可以包括
 
 > > 1. Tagging(打标签，例如标注图片中哪些是猫)
