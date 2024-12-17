@@ -90,4 +90,7 @@
 > > > * 举例说明：
 > > > ### R^2. R² 的计算公式是：R² = 1 - (残差平方和 / TSS)
 > > > * R^2 在0到1之间，越接近于1，模型预测的越准确
-
+> > ### Classification model evaluation 
+> > > ### Accuracy (True Positives + True Negatives)/All predictions
+> > > ### Precision AKA Positive Predictive Value(PPV) True Positives/(True Positives + False Positives)
+> > > ### Recall True Positves/(True Positives + True Negatives)
