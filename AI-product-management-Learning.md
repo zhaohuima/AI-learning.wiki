@@ -77,7 +77,7 @@
 > > 3.2.3. Neural Networks
 
 > ## 4.Training Model Evaluation
-> > ### regressive model evaluation - 方差（Variance）
+> > ### regressive model evaluation - RMSE
 > > > * 方差 (Variance): 在统计学中，方差是用来衡量一组数据离散程度（即数据分散的程度）的指标。方差越大，数据波动越大；方差越小，数据波动越小。
 > > > * 个体层面 (Individual basis): 指的是针对单个个体或数据点的变异性进行衡量。例如，在生物学研究中，我们可以测量一个个体的身高、体重等特征的变异程度。
 > > > * 残差误差 (Residual error): 通常在统计模型（例如线性回归模型）中使用。模型是对实际数据的近似，模型预测值和实际观测值之间的差异称为残差。残差的方差反映了模型未能解释的数据变异性。也就是说，模型预测得越准，残差的方差就越小。
