@@ -95,3 +95,5 @@
 > > > ### Precision AKA Positive Predictive Value(PPV) True Positives/(True Positives + False Positives)
 > > > ### Recall True Positves/(True Positives + True Negatives)
 > > ### 注意model不要overfitting 或者underfitting
+> > > Overfitting. 现象是在测试数据集中model表现差，但在训练测试集中表现好；原因可能是测试数据过拟合（可能是因为没有剔除脏数据）；
+> > > Underfitting. 在测试集和训练数据集中都表现差
