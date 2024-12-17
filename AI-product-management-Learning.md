@@ -94,3 +94,4 @@
 > > > ### Accuracy (True Positives + True Negatives)/All predictions
 > > > ### Precision AKA Positive Predictive Value(PPV) True Positives/(True Positives + False Positives)
 > > > ### Recall True Positves/(True Positives + True Negatives)
+> > ### 注意model不要overfitting 或者underfitting
