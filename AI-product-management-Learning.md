@@ -77,7 +77,8 @@
 > > 3.2.3. Neural Networks
 
 > ## 4.Training Model Evaluation
-> > ### regressive model evaluation - RMSE（Root Mean Squared Error）
+> > ### regressive model evaluation 
+> > > ### RMSE（Root Mean Squared Error）
 > > > * 误差 (Error): 这是最基本的概念，指的是单个预测值与真实值之间的差异。误差可以是正的（预测值偏大）或负的（预测值偏小）。
 > > > * 均方误差 (MSE, Mean Squared Error): 为了综合衡量所有预测值的误差，我们通常会计算误差的平方的平均值。这就是均方误差。平方的目的是为了消除正负误差相互抵消的影响，并放大较大的误差。
 > > > * 均方根误差 (RMSE): 由于 MSE 对误差进行了平方，导致其量纲（单位）与原始数据的量纲不同。为了保持量纲的一致性，并使误差更易于解释，我们对 MSE 取平方根，就得到了 RMSE。RMSE 的计算公式如下：
@@ -87,5 +88,5 @@
 > > > * 真实值 指的是实际观测到的数据。
 > > > * n 指的是样本数量。
 > > > * 举例说明：
-> > > * 假设我们有一个模型，用来预测未来 5 天的气温。模型的预测值和实际值如下表所示：
+> > > ### R^2. R² 的计算公式是：R² = 1 - (残差平方和 / TSS)
 
