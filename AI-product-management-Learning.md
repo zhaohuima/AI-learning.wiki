@@ -48,6 +48,7 @@
 > > > * Intent Recognition（意图识别）也是标注的一种，经常用于chatbot 虚拟助手的开发中，例如针对不同的语句，需要识别出句子的意图是1.set a reminder 2. send an email 3. make a phone call 4. display the time 5. send a text message; 
 > > > * Other Types of Text Classification: Labeling text as containing categories such as political content, hate speech, safety, spam, urgency, or sarcasm
 > > > 2. 图片标注。
+> > > * Bounding Box（边界框，矩形框），就是用矩形来框住图像中的特定物体，以便于机器学习模型进行对象检测和识别。示例：在一张包含多辆汽车和行人的街景图像中，边界框可以围绕每辆汽车和每个行人，帮助模型学习如何识别和定位这些对象。
 
 > > 2. Categorizing（分类）
 
