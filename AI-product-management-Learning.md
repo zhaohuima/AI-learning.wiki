@@ -49,6 +49,7 @@
 > > > > * Other Types of Text Classification: Labeling text as containing categories such as political content, hate speech, safety, spam, urgency, or sarcasm
 > > > 2. 图片标注。
 > > > > * Bounding Box（边界框，矩形框），就是用矩形来框住图像中的特定物体，以便于机器学习模型进行对象检测和识别。示例：在一张包含多辆汽车和行人的街景图像中，边界框可以围绕每辆汽车和每个行人，帮助模型学习如何识别和定位这些对象。
+> > > > * Polygons（多边形）是一种图像标注技术，用于精确地轮廓描绘图像中的对象或感兴趣区域。这种技术通常用于需要高精度标注的场景，例如：医学影像，在医学影像分析中，多边形可以用来标注肿瘤或其他病变区域。
 
 > > 2. Categorizing（分类）
 
