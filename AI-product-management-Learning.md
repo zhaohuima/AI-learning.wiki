@@ -15,7 +15,6 @@
 
 > 第二步：Prioritization **AI Initiative 优先级排序**
 > > 根据RICE框架进行优先级排序（Reach, Impact, Confidence, Effort）
-> > > RICE Acronym
 > > > Reach measures how many people a feature will impact within a specific timeframe. This helps predict the number of users or customers who will benefit from the project.
 > > > Impact evaluates the potential benefit of a feature, predicting how much it will help end-users by solving problems or improving their experience.
 > > > Confidence assesses how certain you are that the feature will deliver the expected benefits based on data, expertise, and past experiences.
@@ -30,12 +29,8 @@ Reach
 Impact
 ×
 Confidence
-)
+)/
 Effort
-RICE Score= 
-Effort
-(Reach×Impact×Confidence)
-​
  
 > > > > Each component is rated on a scale of 1 to 10, and the resulting score helps determine which features should be prioritized on the product roadmap.
 
