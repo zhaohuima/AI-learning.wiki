@@ -37,9 +37,9 @@ Effort
 (Reach×Impact×Confidence)
 ​
  
-> > > Each component is rated on a scale of 1 to 10, and the resulting score helps determine which features should be prioritized on the product roadmap.
+> > > > Each component is rated on a scale of 1 to 10, and the resulting score helps determine which features should be prioritized on the product roadmap.
 
-> > > Note that there are variations of RICE scoring that use different number scales, as well as variations where the Effort score is calculated differently, causing the formula to be 
+> > > > Note that there are variations of RICE scoring that use different number scales, as well as variations where the Effort score is calculated differently, causing the formula to be 
 R
 ×
 I
