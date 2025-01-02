@@ -5,7 +5,7 @@
 ## 4. Model Evaluation and Refinement: Testing models with unseen data and making necessary adjustments
 ## 5. Deployment: Integrating the AI model into the product environment
 ## 6. Monitor and Measure: Continuously monitoring model performance and updating it based on new data and user feedback
-## Reference: https://www.datascience-pm.com/ai-lifecycle/
+## Reference including examples: https://www.datascience-pm.com/ai-lifecycle/
 
 # AI Product Development Producedure 
 ## 1. Business Understanding including PRD Creation
