@@ -15,6 +15,39 @@
 
 > 第二步：Prioritization **AI Initiative 优先级排序**
 > > 根据RICE框架进行优先级排序（Reach, Impact, Confidence, Effort）
+> > > RICE Acronym
+> > > Reach measures how many people a feature will impact within a specific timeframe. This helps predict the number of users or customers who will benefit from the project.
+> > > Impact evaluates the potential benefit of a feature, predicting how much it will help end-users by solving problems or improving their experience.
+> > > Confidence assesses how certain you are that the feature will deliver the expected benefits based on data, expertise, and past experiences.
+> > > Effort estimates the amount of work required to implement the feature, including time, cost, and resources.
+> > > > Calculating the RICE Score
+> > > > We calculated the RICE score using the formula:
+> > > > RICE Score
+=
+(
+Reach
+×
+Impact
+×
+Confidence
+)
+Effort
+RICE Score= 
+Effort
+(Reach×Impact×Confidence)
+​
+ 
+> > > Each component is rated on a scale of 1 to 10, and the resulting score helps determine which features should be prioritized on the product roadmap.
+
+> > > Note that there are variations of RICE scoring that use different number scales, as well as variations where the Effort score is calculated differently, causing the formula to be 
+R
+×
+I
+×
+C
+×
+E
+R×I×C×E instead of the formula we used. Clear communication will help to ensure that you and your team are aligned on your prioritization technique.
 
 > 第二步：Product Requirements(产品需求)。**Feature级别**
 > > 作为AI产品经理，抓住为用户推荐好友可能喜欢的商品这个核心点，引申出更加细节的用户需求，比如user-based collaborative filtering(基于用户的协同过滤。)基于用户的协同过滤 是一种推荐算法，通过分析用户之间的相似性来推荐物品。其核心思想是：
