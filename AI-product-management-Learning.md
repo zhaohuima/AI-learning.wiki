@@ -13,7 +13,12 @@
 > 第一步：（理解业务需求，业务痛点）**Epic级别**
 >>  例如，在一个社交化的电子购物网站中，业务部门通过不能潜在需求的优略势分析，得出潜在的产品战略方向为用户推荐可以为好友购买的商品，促进订单增长.这个可以汇总为一个Epic
 
-> 第二步：Prioritization **AI Initiative 优先级排序**
+> 第二步：Product Requirements(产品需求)。**Feature级别**
+> > 作为AI产品经理，抓住为用户推荐好友可能喜欢的商品这个核心点，引申出更加细节的用户需求，比如user-based collaborative filtering(基于用户的协同过滤。)基于用户的协同过滤 是一种推荐算法，通过分析用户之间的相似性来推荐物品。其核心思想是：
+> > > 相似用户的行为相似：如果用户A和用户B在过去对一些物品有相似的评分或行为，那么用户A喜欢的物品，用户B也可能会喜欢，反之亦然。
+推荐策略：根据目标用户的“邻居”——那些与其兴趣相似的其他用户——的偏好，来推荐物品。
+
+> 第三步：Prioritization **AI features 优先级排序**
 > > 根据RICE框架进行优先级排序（Reach, Impact, Confidence, Effort）
 > > > Reach measures how many people a feature will impact within a specific timeframe. This helps predict the number of users or customers who will benefit from the project.
 > > > Impact evaluates the potential benefit of a feature, predicting how much it will help end-users by solving problems or improving their experience.
@@ -44,23 +49,19 @@ C
 E
 R×I×C×E instead of the formula we used. Clear communication will help to ensure that you and your team are aligned on your prioritization technique.
 
-> 第二步：Product Requirements(产品需求)。**Feature级别**
-> > 作为AI产品经理，抓住为用户推荐好友可能喜欢的商品这个核心点，引申出更加细节的用户需求，比如user-based collaborative filtering(基于用户的协同过滤。)基于用户的协同过滤 是一种推荐算法，通过分析用户之间的相似性来推荐物品。其核心思想是：
-> > > 相似用户的行为相似：如果用户A和用户B在过去对一些物品有相似的评分或行为，那么用户A喜欢的物品，用户B也可能会喜欢，反之亦然。
-推荐策略：根据目标用户的“邻居”——那些与其兴趣相似的其他用户——的偏好，来推荐物品。
 
-> 第三步：寻找不能满足上一步feature描述的产品需求的算法模型 **Story级别**
+> 第四步：寻找不能满足上一步feature描述的产品需求的算法模型 **Story级别**
 > > 找到具体的满足上一步的算法，以user-based collaborative filtering举例，.
 > > > 杰卡德相似度（Jaccard Similarity）
 说明： 杰卡德相似度用于衡量两个用户在共同评分的物品上的重合程度，适用于二元评分数据（如是否购买、是否喜欢）。​
  https://www.cnblogs.com/BlogNetSpace/p/18265441
 应用： 适用于电商平台中基于购买行为的推荐系统。
 
-> 第四步：寻找这个算法所需的数据
+> 第五步：寻找这个算法所需的数据
 
-> 第五步：根据数据类型进行分类（例如回归算法中要找出是auto-regressive 类型的数据还是Exgonous类型的数据），理解每种数据如何contribute 算法模型的输出结果
+> 第六步：根据数据类型进行分类（例如回归算法中要找出是auto-regressive 类型的数据还是Exgonous类型的数据），理解每种数据如何contribute 算法模型的输出结果
 
-> 第六步：根据贡献度的大小，拆分数据的优先级（MVP）
+> 第七步：根据贡献度的大小，拆分数据的优先级（MVP）
 
 ## 2.Data Preparation
 ### 第一步 Data Collection including new data annotation（标注）
