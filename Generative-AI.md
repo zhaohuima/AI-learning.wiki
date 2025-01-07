@@ -6,3 +6,5 @@
 ## Enhance Accuracy
 ### Fine tuning
 > LLM + Topic - Specific Data = better Performing LLM
+### Retrieval Augmented Generation
+> 
