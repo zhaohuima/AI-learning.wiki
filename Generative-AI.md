@@ -7,4 +7,4 @@
 ### Fine tuning
 > LLM + Topic - Specific Data = better Performing LLM
 ### Retrieval Augmented Generation
-> 
+> https://www.youtube.com/watch?v=4PdQ_7sCFYY
