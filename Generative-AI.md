@@ -1,24 +1,18 @@
-# Generative AI Product needs
+# GenAI产品需要考虑的方面：Generative AI Product needs
 ## Text Processing
 ## Operational Cost
 ## Privacy and Security
 ## License Flexibility
-## Enhance Accuracy
-### Fine tuning
-> LLM + Topic - Specific Data = better Performing LLM
-### Retrieval Augmented Generation
-> https://www.youtube.com/watch?v=4PdQ_7sCFYY
-
-## Metrics for GenAI
-# Metrics
+## Measurement & Metrics
+### Metrics
 
 To measure the impact of AI products, product managers should focus on defining clear key performance indicators (KPIs) that align with the product's goals and user needs. These KPIs should consider both performance metrics (e.g., accuracy, precision, recall) and fairness metrics (e.g., demographic parity, equalized odds).
 
-## Traditional Metrics
+#### Traditional Metrics
 
 Metrics like engagement, ROI, satisfaction, and retention are insufficient for measuring AI products such as language models and RAG systems. They don't capture non-deterministic AI behaviors and far-reaching consequences of AI outputs.
 
-## New Metrics
+#### New Metrics
 
 AI-specific metrics are needed to evaluate the accuracy of generated content, relevance to user intent and context, and fairness of language and outputs. Key metrics for a RAG system include:
 
@@ -31,7 +25,7 @@ AI-specific metrics are needed to evaluate the accuracy of generated content, re
   - "Mango Variety Coverage"
 
 example 
-### 可考虑的度量标准
+#### 可考虑的度量标准
 
 | 类别       | 度量标准          | 描述                                                               |
 |------------|-------------------|--------------------------------------------------------------------|
@@ -45,3 +39,9 @@ example
 | 其他       | 流畅度            | 检查聊天机器人沟通中的清晰度和语法正确性                          |
 | 其他       | 多样性            | 确保涵盖广泛的芒果相关主题，并且回答包括多种芒果品种和食谱        |
 | 其他       | 效率              | 测量聊天机器人的响应速度和资源效率          
+## Enhance Accuracy
+### Fine tuning
+> LLM + Topic - Specific Data = better Performing LLM
+### Retrieval Augmented Generation
+> https://www.youtube.com/watch?v=4PdQ_7sCFYY
+
