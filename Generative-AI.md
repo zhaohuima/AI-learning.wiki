@@ -22,12 +22,12 @@ AI-specific metrics are needed to evaluate the accuracy of generated content, re
   - **Geographical Bias**: avoiding preferential treatment based on e.g., mango origin or customer location
 ## Implementing Bias Mitigation Techniques
 
-Practical techniques for bias mitigation:
+> > ***Practical techniques for bias mitigation:
 
-- **Diverse Data Collection**: Assembling wide-ranging datasets is crucial for building inclusive AI systems.
-- **Bias Detection and Regular Audits**: Implementing processes to identify and examine biases within AI systems.
-- **Bias Mitigation Algorithms**: Applying specific algorithms to reduce bias in traditional AI products.
-- **Evaluation Metrics for Language Models**: Using metrics like recall and precision to assess and mitigate bias in language generation and retrieval processes.
+> > - **Diverse Data Collection**: Assembling wide-ranging datasets is crucial for building inclusive AI systems.
+> > - **Bias Detection and Regular Audits**: Implementing processes to identify and examine biases within AI systems.
+> > - **Bias Mitigation Algorithms**: Applying specific algorithms to reduce bias in traditional AI products.
+> > - **Evaluation Metrics for Language Models**: Using metrics like recall and precision to assess and mitigate bias in language generation and retrieval processes.
 
 - **Use case-specific metrics**:
   - "Mango Recipe Accuracy"
