@@ -49,8 +49,39 @@ example
 | 其他       | 多样性            | 确保涵盖广泛的芒果相关主题，并且回答包括多种芒果品种和食谱        |
 | 其他       | 效率              | 测量聊天机器人的响应速度和资源效率          
 ## Enhance Accuracy
+
+#### LLM Performance Optimization Chart
+
+**Y-Axis: LLM Optimization**  
+(Model Improvement, Fine-Tuning, Parameter Optimization)
+
+↑  
+│  
+│         High Context, High Optimization  
+│         (Best Performance)  
+│             [🟢]  
+│  
+│                [⚪] High Optimization, Low Context  
+│  
+│  
+│  
+│------------------------------------------→ **X-Axis: Context Optimization**  
+                                (Prompt Engineering, Context Injection)  
+│  
+│  
+│                [⚪] Low Optimization, High Context  
+│  
+│         Low Context, Low Optimization  
+│         (Baseline Performance)  
+│             [⚪]  
+│  
+0
+
+
 ### Fine tuning
 > LLM + Topic - Specific Data = better Performing LLM
 ### Retrieval Augmented Generation
 > https://www.youtube.com/watch?v=4PdQ_7sCFYY
+
+
 
