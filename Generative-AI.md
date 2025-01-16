@@ -3,6 +3,7 @@
 ## Operational Cost
 ## Privacy and Security
 ## License Flexibility
+## LLMops
 ## Measurement & Metrics
 ### Metrics
 
