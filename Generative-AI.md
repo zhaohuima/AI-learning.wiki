@@ -81,6 +81,11 @@ example
 
 ### Fine tuning
 > LLM + Topic - Specific Data = better Performing LLM
+> Fine-Tuning  is good for 
+> > Emphasizing Knowledge that already exists in the model
+> > customizing the structure or tone of responses
+> > teaching a model very complex instructions
+
 ### Retrieval Augmented Generation
 > https://www.youtube.com/watch?v=4PdQ_7sCFYY
 > What RAG is good for ?
