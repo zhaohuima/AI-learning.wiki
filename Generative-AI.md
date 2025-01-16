@@ -83,7 +83,8 @@ example
 > LLM + Topic - Specific Data = better Performing LLM
 ### Retrieval Augmented Generation
 > https://www.youtube.com/watch?v=4PdQ_7sCFYY
-
-![示例图片](https://example.com/image.jpg "这是图片标题")
+> What RAG good for ?
+> > introducing new information to the model to update its knowledge
+> > reducing hallucinations by controlling content
 
 
