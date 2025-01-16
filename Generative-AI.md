@@ -84,5 +84,6 @@ example
 ### Retrieval Augmented Generation
 > https://www.youtube.com/watch?v=4PdQ_7sCFYY
 
+![示例图片](https://example.com/image.jpg "这是图片标题")
 
 
